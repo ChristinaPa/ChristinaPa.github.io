@@ -29,6 +29,7 @@ export interface Translation {
     skills: string;
     community: string;
     blog: string;
+    speaking: string;
     resources: string;
     interests: string;
     contact: string;
@@ -106,6 +107,13 @@ export interface Translation {
     note: string;
     allArticles: string;
   };
+  speaking: {
+    eyebrow: string;
+    title: string;
+    lead: string;
+    linkLabel: string;
+    items: { description: string }[];
+  };
   resources: {
     eyebrow: string;
     title: string;
@@ -143,6 +151,7 @@ export const ui: Record<Locale, Translation> = {
       skills: 'Skills',
       community: 'Community',
       blog: 'Blog',
+      speaking: 'Speaking',
       resources: 'Resources',
       interests: 'Interests',
       contact: 'Contact',
@@ -313,6 +322,18 @@ export const ui: Record<Locale, Translation> = {
         'My writing is scattered across a few different platforms — LinkedIn, the Microsoft community, and more — so I gather it all here in one place to make it easier to find.',
       allArticles: 'All articles →',
     },
+    speaking: {
+      eyebrow: 'Speaking',
+      title: 'Talks & sessions',
+      lead: 'Conferences and events where I\u2019ve shared what I\u2019m learning.',
+      linkLabel: 'View the deck',
+      items: [
+        {
+          description:
+            'A practical look at designing and deploying AI Landing Zones in Azure — the foundational architecture, governance, networking, and security patterns for running enterprise AI workloads at scale.',
+        },
+      ],
+    },
     resources: {
       eyebrow: 'Toolbox',
       title: 'Resources',
@@ -378,6 +399,7 @@ export const ui: Record<Locale, Translation> = {
       skills: 'Δεξιότητες',
       community: 'Κοινότητα',
       blog: 'Blog',
+      speaking: 'Ομιλίες',
       resources: 'Χρήσιμα websites',
       interests: 'Ενδιαφέροντα',
       contact: 'Επικοινωνία',
@@ -549,6 +571,18 @@ export const ui: Record<Locale, Translation> = {
         'Τα άρθρα μου είναι διάσπαρτα σε διάφορες πλατφόρμες — LinkedIn, την κοινότητα της Microsoft και άλλες — γι’ αυτό τα συγκεντρώνω όλα εδώ σε ένα μέρος, για να βρίσκονται πιο εύκολα.',
       allArticles: 'Όλα τα άρθρα →',
     },
+    speaking: {
+      eyebrow: 'Ομιλίες',
+      title: 'Ομιλίες & sessions',
+      lead: 'Συνέδρια και events όπου μοιράστηκα όσα μαθαίνω.',
+      linkLabel: 'Δες το deck',
+      items: [
+        {
+          description:
+            'Μια πρακτική ματιά στον σχεδιασμό και την ανάπτυξη AI Landing Zones στο Azure — η θεμελιώδης αρχιτεκτονική και τα μοτίβα διακυβέρνησης, δικτύωσης και ασφάλειας για την εκτέλεση enterprise AI workloads σε μεγάλη κλίμακα.',
+        },
+      ],
+    },
     resources: {
       eyebrow: 'Εργαλειοθήκη',
       title: 'Χρήσιμα websites',
@@ -618,6 +652,7 @@ export const ui: Record<Locale, Translation> = {
       skills: 'Fähigkeiten',
       community: 'Community',
       blog: 'Blog',
+      speaking: 'Vorträge',
       resources: 'Ressourcen',
       interests: 'Interessen',
       contact: 'Kontakt',
@@ -788,6 +823,18 @@ export const ui: Record<Locale, Translation> = {
       note:
         'Meine Beiträge sind über verschiedene Plattformen verstreut — LinkedIn, die Microsoft-Community und mehr —, deshalb sammle ich sie hier an einem Ort, damit sie leichter zu finden sind.',
       allArticles: 'Alle Artikel →',
+    },
+    speaking: {
+      eyebrow: 'Vorträge',
+      title: 'Vorträge & Sessions',
+      lead: 'Konferenzen und Events, auf denen ich teile, was ich lerne.',
+      linkLabel: 'Zum Deck',
+      items: [
+        {
+          description:
+            'Ein praxisnaher Blick auf das Entwerfen und Bereitstellen von AI Landing Zones in Azure — die grundlegende Architektur sowie Governance-, Netzwerk- und Sicherheitsmuster für den Betrieb von Enterprise-KI-Workloads in großem Maßstab.',
+        },
+      ],
     },
     resources: {
       eyebrow: 'Toolbox',

@@ -135,6 +135,17 @@ const resourceGroupsMeta: { icon: string; links: { label: string; url: string }[
     ],
   },
 ];
+
+// Talk title, event, date, and deck link stay the same across locales; the blurb comes from t.speaking.items.
+const speakingMeta = [
+  {
+    icon: '🎤',
+    talk: 'AI Landing Zones in Azure',
+    event: 'AI Infrastructure Summit 2026',
+    date: 'September 2026',
+    url: 'https://github.com/ChristinaPa/AI-Infrastructure-Summit-2026',
+  },
+];
 ---
 
 <!-- Hero -->
@@ -381,6 +392,29 @@ const resourceGroupsMeta: { icon: string; links: { label: string; url: string }[
     </div>
   </section>
 )}
+
+<!-- Speaking -->
+<section id="speaking">
+  <div class="container">
+    <p class="eyebrow">{t.speaking.eyebrow}</p>
+    <h2 class="section-title">{t.speaking.title}</h2>
+    <p class="section-lead">{t.speaking.lead}</p>
+    <div class="grid grid-2">
+      {speakingMeta.map((s, i) => (
+        <article class="card">
+          <div class="interest-icon" aria-hidden="true">{s.icon}</div>
+          <span class="post-source">{s.event}</span>
+          <h3>{s.talk}</h3>
+          <p class="muted" style="margin:0 0 0.5rem">{s.date}</p>
+          <p style="margin:0">{t.speaking.items[i].description}</p>
+          <p style="margin:0.75rem 0 0">
+            <a href={s.url} target="_blank" rel="noopener">{t.speaking.linkLabel} →</a>
+          </p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
 
 <!-- Resources -->
 <section id="resources">

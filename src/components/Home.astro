@@ -139,6 +139,13 @@ const resourceGroupsMeta: { icon: string; links: { label: string; url: string }[
 // Talk title, event, date, and deck link stay the same across locales; the blurb comes from t.speaking.items.
 const speakingMeta = [
   {
+    icon: '🤝',
+    talk: 'From MCP to A2A',
+    event: 'DevFest Munich 2026',
+    date: 'December 2026',
+    url: 'https://github.com/ChristinaPa/DevFest-Munich-2026-A2A',
+  },
+  {
     icon: '🎤',
     talk: 'AI Landing Zones in Azure',
     event: 'AI Infrastructure Summit 2026',
@@ -408,7 +415,7 @@ const speakingMeta = [
           <p class="muted" style="margin:0 0 0.5rem">{s.date}</p>
           <p style="margin:0">{t.speaking.items[i].description}</p>
           <p style="margin:0.75rem 0 0">
-            <a href={s.url} target="_blank" rel="noopener">{t.speaking.linkLabel} →</a>
+            <a href={s.url} target="_blank" rel="noopener">{t.speaking.items[i].linkLabel ?? t.speaking.linkLabel} →</a>
           </p>
         </article>
       ))}

@@ -112,7 +112,7 @@ export interface Translation {
     title: string;
     lead: string;
     linkLabel: string;
-    items: { description: string }[];
+    items: { description: string; linkLabel?: string }[];
   };
   resources: {
     eyebrow: string;
@@ -328,6 +328,11 @@ export const ui: Record<Locale, Translation> = {
       lead: 'Conferences and events where I\u2019ve shared what I\u2019m learning.',
       linkLabel: 'View the deck',
       items: [
+        {
+          description:
+            'How the Agent2Agent (A2A) protocol differs from the Model Context Protocol (MCP), with a live demo: a LangGraph agent on Azure, a Microsoft Foundry agent, and a Google ADK agent on Vertex AI Agent Engine planning a business trip together across two clouds.',
+          linkLabel: 'View the demo repo',
+        },
         {
           description:
             'A practical look at designing and deploying AI Landing Zones in Azure — the foundational architecture, governance, networking, and security patterns for running enterprise AI workloads at scale.',
@@ -577,6 +582,11 @@ export const ui: Record<Locale, Translation> = {
       lead: 'Συνέδρια και events όπου μοιράστηκα όσα μαθαίνω.',
       linkLabel: 'Δες το deck',
       items: [
+        {
+          description:
+            'Πώς διαφέρει το πρωτόκολλο Agent2Agent (A2A) από το Model Context Protocol (MCP), με live demo: ένας LangGraph agent στο Azure, ένας Microsoft Foundry agent και ένας Google ADK agent στο Vertex AI Agent Engine οργανώνουν μαζί ένα επαγγελματικό ταξίδι σε δύο clouds.',
+          linkLabel: 'Δες το demo repo',
+        },
         {
           description:
             'Μια πρακτική ματιά στον σχεδιασμό και την ανάπτυξη AI Landing Zones στο Azure — η θεμελιώδης αρχιτεκτονική και τα μοτίβα διακυβέρνησης, δικτύωσης και ασφάλειας για την εκτέλεση enterprise AI workloads σε μεγάλη κλίμακα.',
@@ -830,6 +840,11 @@ export const ui: Record<Locale, Translation> = {
       lead: 'Konferenzen und Events, auf denen ich teile, was ich lerne.',
       linkLabel: 'Zum Deck',
       items: [
+        {
+          description:
+            'Wie sich das Agent2Agent-Protokoll (A2A) vom Model Context Protocol (MCP) unterscheidet, mit Live-Demo: Ein LangGraph-Agent auf Azure, ein Microsoft-Foundry-Agent und ein Google-ADK-Agent auf Vertex AI Agent Engine planen gemeinsam eine Dienstreise über zwei Clouds hinweg.',
+          linkLabel: 'Zum Demo-Repo',
+        },
         {
           description:
             'Ein praxisnaher Blick auf das Entwerfen und Bereitstellen von AI Landing Zones in Azure — die grundlegende Architektur sowie Governance-, Netzwerk- und Sicherheitsmuster für den Betrieb von Enterprise-KI-Workloads in großem Maßstab.',

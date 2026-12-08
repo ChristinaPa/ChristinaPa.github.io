@@ -111,7 +111,7 @@ h1, h2, h3 {
 .nav-menu {
   display: flex;
   align-items: center;
-  gap: 1.4rem;
+  gap: 1.1rem;
   list-style: none;
   margin: 0;
   padding: 0;
@@ -120,6 +120,7 @@ h1, h2, h3 {
   color: var(--text-muted);
   font-weight: 500;
   font-size: 0.95rem;
+  white-space: nowrap;
 }
 .nav-menu a:hover {
   color: var(--text);
@@ -130,24 +131,67 @@ h1, h2, h3 {
   font-weight: 600;
 }
 .lang-switch {
-  display: flex;
-  align-items: center;
-  gap: 0.4rem;
-  padding-left: 0.4rem;
+  position: relative;
+  padding-left: 0.6rem;
   border-left: 1px solid var(--border);
 }
-.lang-switch .lang-link {
+.lang-dropdown summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
   color: var(--text-muted);
   font-size: 0.85rem;
   font-weight: 600;
   letter-spacing: 0.02em;
+  white-space: nowrap;
+  padding: 0.3rem 0.5rem;
+  border-radius: 999px;
 }
-.lang-switch .lang-link:hover {
+.lang-dropdown summary::-webkit-details-marker {
+  display: none;
+}
+.lang-dropdown summary:hover,
+.lang-dropdown[open] summary {
+  color: var(--text);
+  background: var(--bg-subtle);
+}
+.lang-caret {
+  font-size: 0.7rem;
+  transition: transform var(--transition);
+}
+.lang-dropdown[open] .lang-caret {
+  transform: rotate(180deg);
+}
+.lang-menu {
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  right: 0;
+  min-width: 10rem;
+  list-style: none;
+  margin: 0;
+  padding: 0.35rem;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  z-index: 50;
+}
+.lang-menu .lang-link {
+  display: block;
+  padding: 0.45rem 0.7rem;
+  border-radius: calc(var(--radius) - 4px);
+  font-size: 0.9rem;
+}
+.lang-menu .lang-link:hover {
+  background: var(--bg-subtle);
   color: var(--text);
   text-decoration: none;
 }
-.lang-switch .lang-link.active {
+.lang-menu .lang-link.active {
   color: var(--accent);
+  font-weight: 600;
 }
 .translation-notice {
   background: color-mix(in srgb, var(--accent) 12%, var(--bg-elev));
@@ -799,6 +843,15 @@ section {
   }
   .nav-menu.open {
     transform: translateY(0);
+  }
+  .lang-switch {
+    border-left: none;
+    padding-left: 0;
+  }
+  .lang-menu {
+    position: static;
+    margin-top: 0.25rem;
+    box-shadow: none;
   }
   .about-grid {
     grid-template-columns: 1fr;

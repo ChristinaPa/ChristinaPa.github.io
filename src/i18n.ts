@@ -145,8 +145,8 @@ export const ui: Record<Locale, Translation> = {
     metaTitleSuffix: 'Partner Solution Architect',
     nav: {
       about: 'About',
-      focus: 'Focus areas',
-      experience: 'Work experience',
+      focus: 'Focus',
+      experience: 'Experience',
       education: 'Education',
       skills: 'Skills',
       community: 'Community',
@@ -398,7 +398,7 @@ export const ui: Record<Locale, Translation> = {
     metaTitleSuffix: 'Partner Solution Architect',
     nav: {
       about: 'Σχετικά',
-      focus: 'Τομείς εστίασης',
+      focus: 'Εστίαση',
       experience: 'Εμπειρία',
       education: 'Εκπαίδευση',
       skills: 'Δεξιότητες',
@@ -657,7 +657,7 @@ export const ui: Record<Locale, Translation> = {
     nav: {
       about: 'Über mich',
       focus: 'Schwerpunkte',
-      experience: 'Berufserfahrung',
+      experience: 'Erfahrung',
       education: 'Ausbildung',
       skills: 'Fähigkeiten',
       community: 'Community',

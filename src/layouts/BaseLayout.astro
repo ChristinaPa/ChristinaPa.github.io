@@ -107,16 +107,25 @@ const nav = [
           {nav.map((item) => (
             <li><a href={item.href}>{item.label}</a></li>
           ))}
-          <li class="lang-switch" aria-label="Language">
-            {locales.map((l) => (
-              <a
-                href={localeHref(l)}
-                class={l === lang ? 'lang-link active' : 'lang-link'}
-                aria-current={l === lang ? 'true' : undefined}
-                aria-label={localeLabels[l]}
-                title={localeLabels[l]}
-              >{localeNames[l]}</a>
-            ))}
+          <li class="lang-switch">
+            <details class="lang-dropdown">
+              <summary aria-label={`Language: ${localeLabels[lang]}`} title="Language">
+                <span aria-hidden="true">🌐</span> {localeNames[lang]} <span class="lang-caret" aria-hidden="true">▾</span>
+              </summary>
+              <ul class="lang-menu">
+                {locales.map((l) => (
+                  <li>
+                    <a
+                      href={localeHref(l)}
+                      class={l === lang ? 'lang-link active' : 'lang-link'}
+                      aria-current={l === lang ? 'true' : undefined}
+                      hreflang={l}
+                      lang={l}
+                    >{localeNames[l]} · {localeLabels[l]}</a>
+                  </li>
+                ))}
+              </ul>
+            </details>
           </li>
           <li>
             <button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">🌙</button>
@@ -208,6 +217,17 @@ const nav = [
           if (target instanceof Element && target.closest('.nav-menu a')) {
             document.getElementById('nav-menu')?.classList.remove('open');
           }
+          // Close the language dropdown when clicking outside it.
+          document.querySelectorAll('.lang-dropdown[open]').forEach((d) => {
+            if (!(target instanceof Element && d.contains(target))) d.removeAttribute('open');
+          });
+        });
+        document.addEventListener('keydown', (e) => {
+          if (e.key !== 'Escape') return;
+          document.querySelectorAll('.lang-dropdown[open]').forEach((d) => {
+            d.removeAttribute('open');
+            d.querySelector('summary')?.focus();
+          });
         });
       })();
     </script>

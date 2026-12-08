@@ -197,6 +197,10 @@ const speakingMeta = [
     <div class="about-grid">
       <div>
         <p set:html={t.about.para1Html}></p>
+        <aside class="about-callout" aria-labelledby="partner-callout-title">
+          <p class="about-callout-title" id="partner-callout-title"><span aria-hidden="true">🤝</span> {t.about.partnerTitle}</p>
+          <p>{t.about.partnerText}</p>
+        </aside>
         <p set:html={t.about.para2Html}></p>
         <p set:html={t.about.para3Html}></p>
       </div>

@@ -48,6 +48,8 @@ export interface Translation {
     para1Html: string;
     para2Html: string;
     para3Html: string;
+    partnerTitle: string;
+    partnerText: string;
     factRole: string;
     factLocation: string;
     factFocus: string;
@@ -174,6 +176,9 @@ export const ui: Record<Locale, Translation> = {
         '<span class="about-lead">📊 Before that</span> I spent three and a half years as a Data Analytics Cloud Solution Architect, specializing in Microsoft Fabric, Azure Databricks, Synapse, Data Factory, and Power BI. I love delivering technical workshops and sharing what I learn.',
       para3Html:
         '<span class="about-lead">🎤 Beyond the day job</span> I deliver executive briefings — sessions where I meet with customer leadership teams to cut through the noise on AI and translate the technology into clear business value. Alongside this, I serve as Communications Lead of the Mosaic Inclusion Network in Germany, championing multicultural inclusion and representation across our community at Microsoft.',
+      partnerTitle: 'What\u2019s a Microsoft partner?',
+      partnerText:
+        'Partners are independent technology companies, such as consultancies, system integrators and software vendors, that build and deliver solutions on Microsoft\u2019s platform for their customers. They bring industry know-how and hands-on delivery, and Microsoft brings the technology, so customers get solutions that fit their business.',
       factRole: 'Role',
       factLocation: 'Location',
       factFocus: 'Focus',
@@ -427,6 +432,9 @@ export const ui: Record<Locale, Translation> = {
         '<span class="about-lead">📊 Πριν από αυτό</span> πέρασα τρεισήμισι χρόνια ως Data Analytics Cloud Solution Architect, με εξειδίκευση στο Microsoft Fabric, το Azure Databricks, το Synapse, το Data Factory και το Power BI. Λατρεύω να παραδίδω τεχνικά workshops και να μοιράζομαι όσα μαθαίνω.',
       para3Html:
         '<span class="about-lead">🎤 Πέρα από τη δουλειά</span> πραγματοποιώ executive briefings — συναντήσεις με τις ηγετικές ομάδες πελατών, όπου ξεκαθαρίζουμε τον θόρυβο γύρω από το AI και μεταφράζουμε την τεχνολογία σε ξεκάθαρη επιχειρηματική αξία. Παράλληλα, είμαι Communications Lead του Mosaic Inclusion Network στη Γερμανία, προωθώντας την πολυπολιτισμική συμπερίληψη και εκπροσώπηση στην κοινότητά μας στη Microsoft.',
+      partnerTitle: 'Τι είναι ένας Microsoft partner;',
+      partnerText:
+        'Οι partners είναι ανεξάρτητες εταιρείες τεχνολογίας, όπως εταιρείες συμβούλων, system integrators και κατασκευαστές λογισμικού, που σχεδιάζουν και υλοποιούν λύσεις πάνω στην πλατφόρμα της Microsoft για τους πελάτες τους. Εκείνοι φέρνουν την εξειδίκευση στον κλάδο και την πρακτική υλοποίηση, η Microsoft φέρνει την τεχνολογία, ώστε οι πελάτες να έχουν λύσεις που ταιριάζουν στην επιχείρησή τους.',
       factRole: 'Ρόλος',
       factLocation: 'Τοποθεσία',
       factFocus: 'Εστίαση',
@@ -685,6 +693,9 @@ export const ui: Record<Locale, Translation> = {
         '<span class="about-lead">📊 Davor</span> war ich dreieinhalb Jahre als Data Analytics Cloud Solution Architect tätig, spezialisiert auf Microsoft Fabric, Azure Databricks, Synapse, Data Factory und Power BI. Ich liebe es, technische Workshops zu halten und mein Wissen zu teilen.',
       para3Html:
         '<span class="about-lead">🎤 Neben dem Tagesgeschäft</span> halte ich Executive Briefings — Sitzungen mit den Führungsteams von Kunden, in denen wir den Lärm rund um KI durchdringen und die Technologie in klaren geschäftlichen Mehrwert übersetzen. Daneben bin ich Communications Lead des Mosaic Inclusion Network in Deutschland und setze mich für multikulturelle Inklusion und Repräsentation in unserer Community bei Microsoft ein.',
+      partnerTitle: 'Was ist ein Microsoft-Partner?',
+      partnerText:
+        'Partner sind unabhängige Technologieunternehmen wie Beratungen, Systemintegratoren und Softwarehersteller, die auf der Microsoft-Plattform Lösungen für ihre Kunden entwickeln und umsetzen. Sie bringen Branchenwissen und praktische Umsetzungserfahrung mit, Microsoft die Technologie, sodass Kunden Lösungen erhalten, die zu ihrem Geschäft passen.',
       factRole: 'Rolle',
       factLocation: 'Standort',
       factFocus: 'Schwerpunkt',

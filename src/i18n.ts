@@ -293,6 +293,7 @@ export const ui: Record<Locale, Translation> = {
           title: 'Mosaic Inclusion Network',
           description:
             'Communications Lead of the Mosaic Inclusion Network at Microsoft Germany, championing multicultural inclusion and representation across our community at Microsoft.',
+          linkLabels: ['Read my LinkedIn post'],
           note:
             'At Microsoft, an inclusion network is an employee-led community that brings people together around a shared background or experience to foster belonging, drive cultural awareness, and support one another across the company.',
         },
@@ -550,6 +551,7 @@ export const ui: Record<Locale, Translation> = {
           title: 'Mosaic Inclusion Network',
           description:
             'Communications Lead του Mosaic Inclusion Network στη Microsoft Γερμανίας, προωθώντας την πολυπολιτισμική συμπερίληψη και εκπροσώπηση σε όλη την κοινότητά μας στη Microsoft.',
+          linkLabels: ['Διάβασε τη δημοσίευσή μου στο LinkedIn'],
           note:
             'Στη Microsoft, ένα inclusion network είναι μια κοινότητα που καθοδηγείται από εργαζομένους και φέρνει κοντά ανθρώπους με κοινό υπόβαθρο ή εμπειρία, ώστε να καλλιεργεί το αίσθημα του ανήκειν, να ενισχύει την πολιτισμική επίγνωση και να στηρίζει τα μέλη της σε όλη την εταιρεία.',
         },
@@ -811,6 +813,7 @@ export const ui: Record<Locale, Translation> = {
           title: 'Mosaic Inclusion Network',
           description:
             'Communications Lead des Mosaic Inclusion Network bei Microsoft Deutschland, das sich für multikulturelle Inklusion und Repräsentation in unserer gesamten Community bei Microsoft einsetzt.',
+          linkLabels: ['Meinen LinkedIn-Beitrag lesen'],
           note:
             'Bei Microsoft ist ein Inclusion Network eine von Mitarbeitenden geführte Community, die Menschen mit gemeinsamem Hintergrund oder gemeinsamen Erfahrungen zusammenbringt, um Zugehörigkeit zu fördern, kulturelles Bewusstsein zu stärken und einander unternehmensweit zu unterstützen.',
         },

@@ -839,6 +839,9 @@ section {
 .site-footer p {
   margin: 0;
 }
+.site-footer .footer-disclaimer {
+  margin-top: 0.5rem;
+}
 
 /* Responsive */
 @media (max-width: 720px) {

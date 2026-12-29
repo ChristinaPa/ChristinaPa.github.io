@@ -21,6 +21,7 @@ export const localeLabels: Record<Locale, string> = {
 export interface Translation {
   htmlLang: string;
   metaTitleSuffix: string;
+  footerDisclaimer: string;
   nav: {
     about: string;
     focus: string;
@@ -145,6 +146,7 @@ export const ui: Record<Locale, Translation> = {
   en: {
     htmlLang: 'en',
     metaTitleSuffix: 'Partner Solution Architect',
+    footerDisclaimer: 'The views expressed here are my own and do not necessarily reflect the views of my employer.',
     nav: {
       about: 'About',
       focus: 'Focus',
@@ -402,6 +404,7 @@ export const ui: Record<Locale, Translation> = {
   el: {
     htmlLang: 'el',
     metaTitleSuffix: 'Partner Solution Architect',
+    footerDisclaimer: 'Οι απόψεις που εκφράζονται εδώ είναι προσωπικές μου και δεν εκφράζουν κατ’ ανάγκη τις απόψεις του εργοδότη μου.',
     nav: {
       about: 'Σχετικά',
       focus: 'Εστίαση',
@@ -664,6 +667,7 @@ export const ui: Record<Locale, Translation> = {
   de: {
     htmlLang: 'de',
     metaTitleSuffix: 'Partner Solution Architect',
+    footerDisclaimer: 'Die hier geäußerten Ansichten sind meine eigenen und spiegeln nicht notwendigerweise die Ansichten meines Arbeitgebers wider.',
     nav: {
       about: 'Über mich',
       focus: 'Schwerpunkte',

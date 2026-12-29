@@ -404,7 +404,7 @@ export const ui: Record<Locale, Translation> = {
   el: {
     htmlLang: 'el',
     metaTitleSuffix: 'Partner Solution Architect',
-    footerDisclaimer: 'Οι απόψεις που εκφράζονται εδώ είναι προσωπικές μου και δεν εκφράζουν κατ’ ανάγκη τις απόψεις του εργοδότη μου.',
+    footerDisclaimer: 'Οι απόψεις που εκφράζονται εδώ είναι προσωπικές και δεν εκφράζουν κατ’ ανάγκη τις απόψεις του εργοδότη μου.',
     nav: {
       about: 'Σχετικά',
       focus: 'Εστίαση',
